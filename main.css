@@ -1,0 +1,177 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+
+body{
+     background: linear-gradient(135deg, #4f7f61, #6a9b79);
+     background-attachment: fixed;
+}
+
+body,
+input,
+textarea,
+button{
+    font-family: 'Roboto', sans-serif;
+}
+
+header{
+    padding: 16px 0;
+    background: linear-gradient(to right, #07441e, #0b6b31);
+    color: #ecf0f1;
+    margin: 0;
+}
+header,
+section h2{
+    font-family:'Playfair display', sans-serif
+}
+header h1{
+    margin: 0;
+    padding: 0;
+}
+header h1,
+section h2{
+    font-weight: normal;
+}
+header nav li{
+    display: inline;
+    margin-left: 16px;
+    font-size: 16px;
+}
+header nav li a{
+    text-decoration: none;
+    color: #ecf0f1;
+}
+
+.container{
+    max-width: 1180px;
+    width: 100%;
+    margin: 0 auto;
+    background-color: transparent;
+}
+.container h1{
+    font-family: 'Playfair display', sans-serif;
+}
+.container h3{
+     font-family: 'Playfair display', sans-serif;
+     font-weight: normal;
+     margin-bottom: 16px;
+}
+
+.container p{
+    font-family:'roboto', sans-serif;
+}
+
+header .container,
+section .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+section .container{
+    align-items: center;
+}
+section{
+    padding: 24px 0;
+    color: #ecf0f1;
+   
+}
+section h2{
+    margin-bottom: 16px;
+    color: #ecf0f1;
+    font-weight: 600;
+    
+}
+section p{
+    margin-bottom: 8px;
+}
+
+#contact .container{
+    display: block;
+}
+.contact-methods{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 32px;
+}
+
+
+
+body, input, textarea{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+.clinic-image{
+    margin-right: 32px;
+    max-width: 450px;
+    height: auto;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+}
+
+
+.social-links img{
+     height: 32px;
+}
+
+.social-links li{
+    display: inline;
+    margin-right: 8px;
+}
+
+.social-links a{
+    text-decoration: none;
+}
+
+
+
+form input,
+form textarea{
+    display: block;
+    width: 320px;
+    margin-bottom: 8px;
+    padding: 8px;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0,0.1);
+}
+form textarea{
+    resize: none;
+    height: 150px;
+}
+form button{
+    background-color: #095526;
+    color: #ecf0f1;
+    font-weight:bold;
+    transition: background-color 0.3s ease;
+    width: 320px;
+    margin-bottom: 8px;
+    padding: 8px;
+    display: block;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+form button:hover{
+    background-color: #0b6b31;
+}
+
+
+input:focus, textarea:focus{
+    outline: none;
+    border: 1px solid #095526;
+}
+
+
+footer{
+    background: linear-gradient(to right, #07441e, #0b6b31);
+    color: #ecf0f1;
+    padding: 16px 0;
+}
+.adress p{
+    color: #095526;
+}
+
+
+
